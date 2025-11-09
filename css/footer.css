@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+footer {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    background: #222222;
+    color: white;
+}
+
+footer h1 {
+    font-size: 25px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+p {
+    margin-top: 15px;
+}
+
+.contenido-footer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+    flex-wrap: wrap; /* Permite que las columnas se envuelvan en pantallas pequeñas */
+}
+
+.footer-col {
+    flex-basis: 30%; /* Base para 3 columnas en pantallas grandes */
+    padding: 0 10px;
+    min-width: 250px; /* Asegura un ancho mínimo para que el contenido no se comprima demasiado */
+}
+
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+
+.seccion-info {
+    text-align: center;
+}
+
+.seccion-info h1, .seccion-info p {
+    text-align: center;
+}
+
+.telefono-contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 17px;
+}
+
+.seccion-redes {
+    text-align: center;
+}
+
+.iconos-redes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.iconos-redes a {
+    color: white;
+    font-size: 25px;
+    transition: color 0.3s ease;
+    margin: 10px;
+    margin-top: 10px;
+}
+
+.iconos-redes a:hover {
+    color: #007bb6;
+}
+
+.derechos {
+    padding: 8px 0;
+    background: transparent;
+    width: 100%;
+    text-align: center;
+    border-top: 2px solid gray;
+    margin-top: 20px;
+}
+
+.derechos p{
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.metodos-pago {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.metodos-pago h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.pago-logo {
+    width: 46px;
+    height: auto;
+    margin: 0 5px;
+    vertical-align: middle;
+    padding: 2px;
+    border-radius: 50%;
+}
+
+.seccion-redes h3:last-of-type {
+    margin-top: 25px;
+}
+
+.pagos{
+    margin-top: 40px;
+}
+
+
+/*Adapatividad*/
+
+@media (max-width: 768px) {
+    .contenido-footer {
+        gap: 30px;
+    }
+
+    .footer-col {
+        flex-basis: 45%; 
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenido-footer {
+        padding: 20px 2%;
+        gap: 20px;
+    }
+
+    .footer-col {
+        flex-basis: 100%;
+        text-align: center;
+        margin-bottom: 30px;
+        min-width: 100%;
+    }
+
+    .footer-col h3 {
+        text-align: center; 
+    }
+
+    footer h1 {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .telefono-contacto {
+        justify-content: center;
+    }
+}
